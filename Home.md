@@ -39,7 +39,7 @@ https://www.url2png.com/
 
 **Checkphish**
 
-![alt](url: https://checkphish.bolster.ai/live-url-scan/) https://checkphish.bolster.ai/live-url-scan/
+![alt](https://checkphish.bolster.ai/live-url-scan/) https://checkphish.bolster.ai/live-url-scan/
 
 **Web-check.xyz**
 
