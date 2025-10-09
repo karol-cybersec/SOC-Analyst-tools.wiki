@@ -39,11 +39,11 @@ https://www.url2png.com/
 
 **Checkphish**
 
-!(https://checkphish.bolster.ai/live-url-scan/) https://checkphish.bolster.ai/live-url-scan/
+https://checkphish.bolster.ai/live-url-scan/
 
-!Web-check.xyz)**Web-check.xyz**
+![alt](url)**Web-check.xyz**
 
-https://web-check.xyz/
+https://web-check.xyz/ n
 
 **Cyber URL Scanner**
 
